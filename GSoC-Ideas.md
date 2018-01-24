@@ -1,13 +1,5 @@
 This page contains ideas for [Google Summer of Code](https://summerofcode.withgoogle.com/).
 
-## Design new client based on Vue-JS library
-
-To be described
-
-## Update for QGIS3
-
-To be described
-
 ## Add support for WPS in publication process 
 
 Goal: Gisquick as web GIS platform (not only publishing, but also a processing platform)
@@ -18,5 +10,16 @@ Goal: Gisquick as web GIS platform (not only publishing, but also a processing p
   * Output data downloadable vs. integrated into map project(?)
 * Handle process status info (asynchronous mode)
 * Handle different input parameters (numeric, text, date, ...)
+
+## Design new client based on Vue-JS library
+
+To be described
+
+## Update for QGIS3
+
+Goal: Update Gisquick technology to support QGIS3.
+
+* Rewrite plugin for QGIS3
+* Update Gisquick server-side application to support QGIS3 server
 
 ## ?
