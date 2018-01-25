@@ -1,5 +1,7 @@
 This page contains ideas for [Google Summer of Code](https://summerofcode.withgoogle.com/).
 
+**Mentors:** Martin Landa, Jáchym Čepický, Marcel Dančák
+
 ## Add support for WPS in publication process 
 
 Goal: Gisquick as web GIS platform (not only publishing, but also a processing platform)
