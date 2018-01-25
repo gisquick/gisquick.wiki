@@ -1,10 +1,10 @@
 This page contains ideas for [Google Summer of Code](https://summerofcode.withgoogle.com/).
 
-**Mentors:** Martin Landa, Jáchym Čepický, Marcel Dančák
+**Mentors:** Martin Landa, Jachym Cepicky, Marcel Dancak (?)
 
 ## Add support for WPS in publication process 
 
-Goal: Gisquick as web GIS platform (not only publishing, but also a processing platform)
+**Description:** Gisquick as web GIS platform (not only publishing, but also a processing platform)
 
 * Implement a new functionality into QGIS plugin for integrating a WPS process into publishing process
 * Implement generic logic for web client to handle a WPS process
@@ -12,6 +12,16 @@ Goal: Gisquick as web GIS platform (not only publishing, but also a processing p
   * Output data downloadable vs. integrated into map project(?)
 * Handle process status info (asynchronous mode)
 * Handle different input parameters (numeric, text, date, ...)
+
+**Mentors:** Martin Landa, Jachym Cepicky
+
+**Rating**: medium
+
+**Expected Outcomes**: New Gisquick plugin and web client with WPS integrated, sample project with WPS demostration
+
+**Skills**: Basic GIS experience, OGC OWS knowledge, Javascript programming experience
+
+**Test of skills**: Prepare detailed roadmap describing scenario of implementation
 
 ## Design new client based on Vue-JS library
 
