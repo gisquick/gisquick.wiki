@@ -13,7 +13,7 @@ This page contains ideas for [Google Summer of Code](https://summerofcode.withgo
 * Handle process status info (asynchronous mode)
 * Handle different input parameters (numeric, text, date, ...)
 
-**Mentors:** Martin Landa, Jachym Cepicky
+**Mentors:** Martin Landa, Jachym Cepicky, Marcel Dancak (?)
 
 **Rating**: medium
 
