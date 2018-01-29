@@ -1,6 +1,6 @@
 This page contains ideas for [Google Summer of Code](https://summerofcode.withgoogle.com/) 2018.
 
-**Mentors:** Martin Landa, Jachym Cepicky, Marcel Dancak (?)
+**Mentors:** Martin Landa, Jachym Cepicky, Marcel Dancak
 
 ## Add support for WPS in publication process 
 
@@ -13,7 +13,7 @@ This page contains ideas for [Google Summer of Code](https://summerofcode.withgo
 * Handle process status info (asynchronous mode)
 * Handle different input parameters (numeric, text, date, ...)
 
-**Mentors**: Martin Landa, Jachym Cepicky, Marcel Dancak (?)
+**Mentors**: Martin Landa, Jachym Cepicky, Marcel Dancak
 
 **Rating**: medium
 
