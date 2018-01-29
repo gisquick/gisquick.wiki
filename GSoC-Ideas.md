@@ -22,16 +22,3 @@ This page contains ideas for [Google Summer of Code](https://summerofcode.withgo
 **Skills**: Basic GIS experience, OGC OWS knowledge, Javascript programming experience
 
 **Test of skills**: Prepare detailed roadmap describing scenario of implementation
-
-## Design new client based on Vue-JS library
-
-To be described
-
-## Update for QGIS3
-
-Goal: Update Gisquick technology to support QGIS3.
-
-* Rewrite plugin for QGIS3
-* Update Gisquick server-side application to support QGIS3 server
-
-## ?
