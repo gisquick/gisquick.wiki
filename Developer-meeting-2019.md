@@ -12,6 +12,7 @@
 
 ## Program
 ### Monday 8.7.2019
+
 Jachym, David, Clemens, (Marcel?)
 
 | Time        | Agenda           |
@@ -21,7 +22,9 @@ Jachym, David, Clemens, (Marcel?)
 | 18:00 | Beer      |
 
 ### Thuesday 9.7.2019
+
 Jachym, David, Martin, Marcel
+
 | Time        | Agenda           |
 | ------------- |-------------|
 | 9:00     | Meeting starts |
