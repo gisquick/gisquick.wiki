@@ -13,7 +13,7 @@
 ## Program
 ### Monday 8.7.2019
 
-Jachym, David, Clemens, (Marcel?)
+Jachym, David, Clemens, (Marcel?), (Martin?)
 
 | Time        | Agenda           |
 | ------------- |-------------|
