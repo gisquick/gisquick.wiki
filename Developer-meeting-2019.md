@@ -31,3 +31,7 @@ Jachym, David, Martin, Marcel
 | ...      | ...      |
 | 14:00      | Meeting ends      |
 |
+
+## Venue
+
+[Pracovna](http://pracovna.cz/kontakt/)
