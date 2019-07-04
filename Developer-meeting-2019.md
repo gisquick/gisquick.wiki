@@ -10,6 +10,13 @@
 * Development organisation
   * Always merge commits `git rebase -i ^COMMIT_ID` into one
 
+## Place
+
+Kavárna Pracovna, Prague
+
+https://www.openstreetmap.org/node/3219010176
+
+
 ## Program
 ### Monday 8.7.2019
 
@@ -17,7 +24,7 @@ Jachym, David, Clemens, (Marcel?), (Martin?)
 
 | Time        | Agenda           |
 | ------------- |-------------|
-| 10:00      | Meeting starts |
+| 11:00      | Meeting starts |
 | ...      | ...      |
 | 18:00 | Beer      |
 
